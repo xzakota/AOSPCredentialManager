@@ -1,0 +1,10 @@
+[versions]
+agp = "9.1.1"
+
+[libraries]
+androidvmtools = { module = "com.github.vova7878:AndroidVMTools", version = "335b118dbb" }
+r8-annotations = { module = "com.github.vova7878:R8Annotations", version = "v0.0.5" }
+
+[plugins]
+android-application = { id = "com.android.application", version.ref = "agp" }
+zygisk-java = { id = "com.github.vova7878.ZygoteLoader", version = "1bcced056d" }
